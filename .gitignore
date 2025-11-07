@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependency directories
+backend/node_modules
+frontend/node_modules
+frontend_next_backup/
+frontend_next_backup/node_modules
+backend/src
+backend/test
+backend/prisma
+backend/generated
+
+# Legacy config artifacts
+backend/tsconfig.json
+backend/tsconfig.build.json
+backend/nest-cli.json
+backend/eslint.config.mjs
+
+# Build outputs
+backend/dist
+frontend/dist
+
+# SQLite database
+backend/vibe_cart.sqlite
+
+# Environment files
+.env
+.env.*
+
+# IDE/editor settings
+.idea/
+.vscode/
+*.swp
+
+# Misc
+*.DS_Store
+Thumbs.db
+
+.vercel
